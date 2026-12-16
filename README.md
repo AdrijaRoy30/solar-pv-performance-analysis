@@ -38,6 +38,11 @@ Temperature was maintained at 25°C while irradiance was varied.
 | 600 | 185.5619 |
 | 800 | 252.5586 |
 | 1000 | 320.5259 |
+
+### Irradiance Performance Graph
+
+![Irradiance Analysis](results/Irradiance_Analysis.png)
+
 ### Irradiance Performance Graph
 
 ![Irradiance Analysis](results/Irradiance_Analysis.png)
