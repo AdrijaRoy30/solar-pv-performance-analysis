@@ -43,10 +43,6 @@ Temperature was maintained at 25°C while irradiance was varied.
 
 ![Irradiance Analysis](results/Irradiance_Analysis.png)
 
-### Irradiance Performance Graph
-
-![Irradiance Analysis](results/Irradiance_Analysis.png)
-
 ## Temperature Analysis
 
 Irradiance was maintained at 1000 W/m² while temperature was varied.
