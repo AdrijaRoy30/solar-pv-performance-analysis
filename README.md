@@ -38,6 +38,9 @@ Temperature was maintained at 25°C while irradiance was varied.
 | 600 | 185.5619 |
 | 800 | 252.5586 |
 | 1000 | 320.5259 |
+### Irradiance Performance Graph
+
+![Irradiance Analysis](results/Irradiance_Analysis.png)
 
 ## Temperature Analysis
 
@@ -48,7 +51,17 @@ Irradiance was maintained at 1000 W/m² while temperature was varied.
 | 25 | 320.5259 | 33.5850 |
 | 35 | 309.6025 | 32.6574 |
 | 45 | 298.4578 | 31.3180 |
+### Temperature Performance Graph
 
+![Temperature Analysis](results/Temperature_Analysis.png)
+
+### I-V Characteristic
+
+![I-V Curve](results/IV_Characteristic.png)
+
+### P-V Characteristic
+
+![P-V Curve](results/PV_Characteristic.png)
 ## Key Findings
 
 - Increasing irradiance increases the maximum output power.
